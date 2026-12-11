@@ -1,0 +1,17 @@
+
+gradio
+langchain
+langchain-openai
+langchain-core
+langgraph
+langchain-mcp-adapters
+mcp[cli]
+python-dotenv
+pydantic
+
+azure-identity
+azure-core
+azure-mgmt-advisor
+azure-mgmt-consumption
+azure-mgmt-costmanagement
+azure-mgmt-resourcegraph
